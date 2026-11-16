@@ -1,0 +1,12 @@
+{
+  "tag": "v2.21.0",
+  "title": "Zoopli 2.21.0",
+  "package": "com.zoopli.app",
+  "files": [
+    {
+      "name": "zoopli-2.21.0.apk",
+      "stable": "Zoopli.apk"
+    }
+  ],
+  "notes": "Zoopli 2.21.0 for Android 7.0 and up.\n\n| file | what |\n|---|---|\n| `zoopli-2.21.0.apk` | the app |\n| `Zoopli.apk` | the same file under a name that never changes, for an always-latest link |\n\nSigned with the release key, so it installs over earlier versions and keeps your data.\n"
+}
